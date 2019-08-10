@@ -1,0 +1,14 @@
+bienvenidos al proyecto...
+
+El proyecto se trata de una pagina que realiza las siguientes funciones: en donde el gerente se loguea con su usuario y contraseña, luego el puede realizar el ingreso de nuevos cliente y revisar los registros de los clientes ya existentes en la base de datos, puede eliminar y actualizar la información, también puede ver los productos y hacer una facturación.
+
+para instalarlo: necesita tener o descargar wampserver cualquiera de sus versiones,después cuando ya este descargado guarde los archivos del proyecto en donde quedaron los archivos del programa wampserver, que normalmente están en el disco local, luego entran a la carpeta que se llama wamp y luego a la carpeta www y dentro de esta carpeta pegan y guardan los archivos del proyecto.
+
+después tienen que encender el wampserver y esperan a que se ponga verde el símbolo del programa.
+
+luego entran al navegador preferiblemente google, escriben localhost y seleccionan la carpeta con el nombre del proyecto y desde hay comienzan a revisar el programa. 
+
+dentro de los archivos del programa hay una carpeta que se llama database y dentro de esta se encuentra la base de datos para ser importada:
+1. entran al navegador escriben localhost y cuando terminen de cargar la búsqueda, busquen y pulsen en donde dice phpMYAdmin  entran como usuario root y continúan. 
+2. cuando ya este cargado buscan en una parte donde dice importar, pulsan y luego les dice que seleccione el archivo que tiene que quiere importar pulsan hay y buscan el archivo de la base de datos que esta dentro de la carpeta database de los archivos del proyecto.
+3. lo seleccionan, abrir y cuando ya este cargado guardar y listo ya tienen su base de datos subida.
